@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="160" alt="CuePress logo"></p>
+<p align="center"><img src="assets/logo.webp" width="160" alt="CuePress logo"></p>
 
 # CuePress
 
