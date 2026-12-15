@@ -15,6 +15,8 @@ execution, or direct writes to live pages. CuePress is built for client sites:
 scoped per-site token (stored only as a SHA-256 hash), draft workspace,
 preview links, explicit confirm-to-apply, audit log, one-call rollback.
 
+<p align="center"><img src="assets/demo.gif" width="960" alt="CuePress demo: agent edits a draft, human previews and approves, change goes live, one-call rollback"></p>
+
 ## The workflow
 
 1. **A client asks for a change.** Example: a client product page,
